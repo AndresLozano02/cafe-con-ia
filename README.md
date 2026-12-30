@@ -4,6 +4,9 @@ An autonomous studio that produces a daily 45–60 second vertical video in Mexi
 picks three AI stories, checks them against their sources and writes the script; the code turns that
 script into a voiced, animated 3D reel and publishes it to Instagram.
 
+Started as "5 Minutes Coffee", an n8n workflow that sent a daily AI news brief. It is now an agent
+that writes, voices, renders and publishes the reel.
+
 ![Frames from the sample script](docs/frames.jpg)
 
 ## How it works
