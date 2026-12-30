@@ -1,0 +1,18 @@
+node_modules/
+.env
+__pycache__/
+# Se descarga o se genera
+modelo/
+dia/
+listo/
+out/
+numeros/
+historial.json
+guia/VOCES.json
+guia/NUMEROS.md
+guia/PUBLICACION.txt
+public/dia/
+public/sfx/
+src/dia/
+marcas/coleccion.json
+marcas/bajados/

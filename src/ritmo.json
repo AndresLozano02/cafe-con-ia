@@ -1,0 +1,8 @@
+{
+ "nota": "Único lugar donde se cambia la velocidad del video. voz: 1 es la velocidad natural de Alex; menos es más lento. silencio, en segundos: frase es lo que se calla después de un punto; coma, lo más que se calla en cualquier otro lugar. final: lo que se calla antes de cambiar de escena. pulso: cuadros por tiempo musical (18 = 100 por minuto); debe ser par.",
+ "voz": 0.88,
+ "silencio": { "frase": 0.34, "coma": 0.14 },
+ "final": { "corte": 0.26, "ola": 0.34, "ultimo": 0.7 },
+ "tarjeta": { "minimo": 2.0, "maximo": 5.6 },
+ "pulso": 18
+}

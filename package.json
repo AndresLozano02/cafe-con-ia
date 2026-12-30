@@ -1,0 +1,40 @@
+{
+  "name": "cafe-con-ia",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/instalar.mjs",
+    "studio": "remotion studio src/index.ts",
+    "noticias": "node scripts/noticias.mjs",
+    "validar": "node scripts/validar.mjs",
+    "voz": "node scripts/voz.mjs",
+    "elevenlabs": "node scripts/elevenlabs.mjs",
+    "musica": "node scripts/musica.mjs",
+    "render": "node scripts/render.mjs",
+    "diario": "node scripts/diario.mjs",
+    "test": "node --test scripts/elevenlabs.test.mjs"
+  },
+  "dependencies": {
+    "@react-three/fiber": "^9.8.2",
+    "@remotion/bundler": "^4.0.551",
+    "@remotion/cli": "^4.0.551",
+    "@remotion/google-fonts": "^4.0.551",
+    "@remotion/media-utils": "^4.0.551",
+    "@remotion/renderer": "^4.0.551",
+    "@remotion/three": "^4.0.551",
+    "@spelling-creator/spellophone": "^0.2.1",
+    "onnxruntime-node": "^1.24.3",
+    "react": "^19.2.3",
+    "react-dom": "^19.2.3",
+    "remotion": "^4.0.551",
+    "sharp": "^0.35.6",
+    "three": "^0.182.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.182.0",
+    "typescript": "^5.9.3"
+  }
+}

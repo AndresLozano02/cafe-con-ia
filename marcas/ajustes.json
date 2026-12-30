@@ -1,0 +1,8 @@
+{
+ "chatgpt": { "es": "openai", "n": "ChatGPT" }, "gpt": { "es": "openai", "n": "GPT" }, "astra": { "es": "openai", "n": "Astra" }, "codex": { "es": "openai", "n": "Codex" },
+ "llama": { "es": "meta", "n": "Llama" }, "siri": { "es": "apple", "n": "Siri" }, "iphone": { "es": "apple", "n": "iPhone" }, "twitter": { "es": "x", "n": "X" },
+ "googledeepmind": { "es": "deepmind", "n": "Google DeepMind" }, "googlesearch": { "es": "google", "n": "Google" }, "buscadordegoogle": { "es": "google", "n": "Google" }, "googlechrome": { "es": "chrome", "n": "Chrome" }, "googlegemini": { "es": "gemini", "n": "Gemini" },
+ "windows": { "es": "microsoftwindows", "n": "Windows" }, "teams": { "es": "microsoftteams", "n": "Teams" }, "office": { "es": "microsoft", "n": "Office" }, "microsoftcopilot": { "es": "copilot", "n": "Copilot" },
+ "photoshop": { "es": "adobephotoshop", "n": "Photoshop" }, "netflix": { "f": "#000000", "lado": 0.8 }, "sora": { "lado": 0.8 }, "mercedesbenz": { "es": "mercedes", "n": "Mercedes" }, "nytimes": { "es": "newyorktimes", "n": "NYT" }, "thenewyorktimes": { "es": "newyorktimes", "n": "NYT" },
+ "spacexstarlink": { "es": "spacex", "n": "SpaceX" }, "metaplatforms": { "es": "meta", "n": "Meta" }, "warner": { "es": "warnerbros", "n": "Warner Bros" }, "claudeai": { "es": "claude", "n": "Claude" }
+}

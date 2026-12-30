@@ -1,0 +1,167 @@
+{
+ "voz": "em_alex",
+ "escenas": [
+  {
+   "id": "gancho",
+   "tipo": "gancho",
+   "formula": "numero",
+   "mundo": "cafeteria",
+   "titulo": "Un amigo de *$999 al mes*",
+   "objeto": "collar",
+   "texto_objeto": "$999",
+   "voz": "{sorpresa} {objeto} ¡Este amigo cuesta casi mil dólares al mes! {sigue} {acerca} {palma} Y ni siquiera es una persona.",
+   "tarjetas": [
+    {
+     "tipo": "sello",
+     "texto": "No es humano"
+    }
+   ]
+  },
+  {
+   "id": "n1",
+   "tipo": "noticia",
+   "mundo": "pradera",
+   "marcas": [
+    "Friend"
+   ],
+   "titulo": "Se llama *Friend*",
+   "objeto": "collar",
+   "voz": "{explica} Se llama [Friend|frend] y es un collar {objeto} {senala} que platica contigo. {sigue} {arriba} Ahora también podrá hacer tus compras. {sigue} {sorpresa} Al año, {grita} son casi doce mil dólares.",
+   "tarjetas": [
+    {
+     "tipo": "titular",
+     "medio": "TechCrunch",
+     "texto": "El collar de IA Friend ya hace mandados, por $999 al mes",
+     "resalta": "ya hace mandados",
+     "fecha": "22 dic"
+    },
+    {
+     "tipo": "dato",
+     "antes": "$",
+     "numero": 11988,
+     "texto": "dólares al año"
+    }
+   ],
+   "fuente": "TechCrunch",
+   "link": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "titulo_original": "Friend’s AI pendant now does errands — for a whopping $999 a month"
+  },
+  {
+   "id": "n1b",
+   "tipo": "noticia",
+   "mundo": "servidores",
+   "titulo": "¿Por qué *tan caro*?",
+   "objeto": "monedas",
+   "accesorios": [
+    "corona"
+   ],
+   "voz": "{piensa} ¿Por qué tan caro? {objeto} Hacerlo pensar, dice su creador, {sigue} {accion} cuesta hasta novecientos dólares al mes. {sigue} {senala_izq} Un mes {acerca} {nose} alcanza para unos cuatro años de ChatGPT Plus.",
+   "tarjetas": [
+    {
+     "tipo": "dato",
+     "antes": "hasta $",
+     "numero": 900,
+     "texto": "al mes en computadoras"
+    },
+    {
+     "tipo": "compara",
+     "a": {
+      "marca": "Friend",
+      "texto": "1 mes"
+     },
+     "b": {
+      "marca": "ChatGPT",
+      "texto": "4 años"
+     },
+     "signo": "="
+    }
+   ],
+   "datos_extra": [
+    {
+     "dato": "ChatGPT Plus cuesta 20 dólares al mes: 999 entre 20 son 50 meses, unos cuatro años",
+     "link": "https://help.openai.com/en/articles/6950777-what-is-chatgpt-plus"
+    }
+   ]
+  },
+  {
+   "id": "n2",
+   "tipo": "noticia",
+   "mundo": "oficina",
+   "marcas": [
+    "Grammarly"
+   ],
+   "titulo": "Usaron a *Stephen King*",
+   "objeto": "laptop",
+   "marca_objeto": "Grammarly",
+   "accesorios": [
+    "corbata"
+   ],
+   "voz": "{explica} {objeto} [Grammarly|grámarli] es una app que corrige textos. {sigue} {senala} Daba consejos a nombre de [Stephen King|stíven king], {enojo} sin permiso. {sigue} {piensa} Si un juez lo aprueba, {grita} pagará hasta tres y medio millones de dólares.",
+   "tarjetas": [
+    {
+     "tipo": "compara",
+     "a": {
+      "marca": "Grammarly",
+      "texto": "Consejo de IA"
+     },
+     "b": {
+      "texto": "Con nombre de Stephen King"
+     },
+     "signo": "→"
+    },
+    {
+     "tipo": "dato",
+     "antes": "$",
+     "numero": 3.5,
+     "despues": " M",
+     "texto": "de dólares, si un juez aprueba"
+    }
+   ],
+   "fuente": "Engadget",
+   "link": "https://www.engadget.com/2354978/grammarly-settle-lawsuit-expert-review-ai-tool/",
+   "titulo_original": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature"
+  },
+  {
+   "id": "n3",
+   "tipo": "noticia",
+   "mundo": "escuela",
+   "marcas": [
+    "OpenAI"
+   ],
+   "titulo": "El libro que *nadie entiende*",
+   "objeto": "libro",
+   "accesorios": [
+    "detective"
+   ],
+   "voz": "{lupa} Nadie ha podido leer {objeto} {senala} este libro de seiscientos años. {sigue} {robot} Un programador se lo dio a la IA de OpenAI. {triste} ¡Se rindió! {sigue} {aplaude} Pero hizo algo raro: {acerca} no inventó la respuesta.",
+   "tarjetas": [
+    {
+     "tipo": "sello",
+     "texto": "Se rindió"
+    },
+    {
+     "tipo": "texto",
+     "texto": "¡Pero *no inventó*!"
+    }
+   ],
+   "fuente": "Xataka",
+   "link": "https://www.xataka.com/investigacion/le-pidieron-a-gpt-6-3-astra-que-descifrara-manuscrito-voynich-se-rindio-dos-veces-inventarse-solucion",
+   "titulo_original": "Le pidieron a GPT-6.3 Astra que descifrara el manuscrito Voynich. Se rindió dos veces antes que inventarse una solución"
+  },
+  {
+   "id": "cierre",
+   "tipo": "cierre",
+   "mundo": "cafeteria",
+   "titulo": "¿Cuánto *pagarías*?",
+   "objeto": "enviar",
+   "voz": "{a_ti} ¿Cuánto pagarías por un amigo {objeto} que nunca te deja en visto? {sigue} {senala} Mándaselo {accion} {rie} a uno que salga gratis.",
+   "tarjetas": [
+    {
+     "tipo": "texto",
+     "texto": "Mándaselo a *uno gratis*"
+    }
+   ]
+  }
+ ],
+ "descripcion": "Hay un amigo que cuesta casi mil dólares al mes, y no es humano 🤖💸\n\n💸 Friend, el collar con inteligencia artificial, ahora podrá navegar y comprar por ti: 999 dólares al mes con todo y collar (TechCrunch)\n✍️ La empresa de Grammarly pagará hasta 3.5 millones de dólares por dar consejos con nombres de autores sin permiso, si un juez aprueba el acuerdo (Engadget)\n📜 La nueva IA de OpenAI se rindió dos veces con un libro de 600 años, según el programador que la puso a prueba (Xataka)\n\n¿Cuánto pagarías por un amigo que nunca te deja en visto? Mándaselo a uno que te salga gratis.\n\n#inteligenciaartificial #noticias #tecnologia #chatgpt #cafeconia"
+}
